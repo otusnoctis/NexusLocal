@@ -1,0 +1,25 @@
+# Build output
+bin/
+obj/
+publish/
+
+# NuGet (legacy, por si acaso)
+/packages/
+
+# Rider / ReSharper
+.idea/
+riderModule.iml
+*.sln.iml
+/_ReSharper.Caches/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
