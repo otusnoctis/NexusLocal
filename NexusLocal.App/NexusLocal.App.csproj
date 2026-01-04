@@ -13,7 +13,7 @@
         <!-- unpackaged -->
         <WindowsPackageType>None</WindowsPackageType>
 
-        <ApplicationTitle>NexusLocal.App</ApplicationTitle>
+        <ApplicationTitle>Nexus Local</ApplicationTitle>
         <ApplicationId>com.companyname.nexuslocal.app</ApplicationId>
         <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
         <ApplicationVersion>1</ApplicationVersion>
@@ -35,6 +35,7 @@
         <MauiImage Update="Resources\Images\dotnet_bot.svg" BaseSize="168,208" />
         <MauiFont Include="Resources\Fonts\*" />
         <MauiAsset Include="Resources\Raw\**" LogicalName="%(RecursiveDir)%(Filename)%(Extension)" />
+        <MauiAsset Include="wwwroot\**" LogicalName="%(RecursiveDir)%(Filename)%(Extension)" />
     </ItemGroup>
 
     <ItemGroup>
