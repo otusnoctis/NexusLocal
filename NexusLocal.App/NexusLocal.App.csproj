@@ -39,6 +39,12 @@
     </ItemGroup>
 
     <ItemGroup>
+        <MauiAsset Include="$(BaseIntermediateOutputPath)scopedcss/bundle/$(AssemblyName).styles.css"
+                   LogicalName="$(AssemblyName).styles.css"
+                   Condition="Exists('$(BaseIntermediateOutputPath)scopedcss/bundle/$(AssemblyName).styles.css')" />
+    </ItemGroup>
+
+    <ItemGroup>
       <MauiPlatformSpecificFolder Remove="Platforms\Android\" />
       <MauiPlatformSpecificFolder Remove="Platforms\iOS\" />
       <MauiPlatformSpecificFolder Remove="Platforms\MacCatalyst\" />
